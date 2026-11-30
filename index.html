@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bracket Pair Checker 🧮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 159</span>
+            <h1>🧮 BRACKET PAIR CHECKER</h1>
+            <p>Periksa apakah kurung (), {}, dan [] dalam kodenu sudah berpasangan seimbang!</p>
+        </header>
+
+        <!-- Input Area Kode -->
+        <div class="input-section">
+            <label for="code-input">Masukkan Kode / Baris Teks:</label>
+            <textarea id="code-input" placeholder="Ketik potongan kode di sini...">function cekValidasi(data) { const arr = [1, (2 + 3)]; return arr; }</textarea>
+        </div>
+
+        <!-- Status Validasi Bar -->
+        <div class="status-bar valid" id="status-bar">
+            <span>Status Kurung: <strong id="status-text">Semua pasangan kurung seimbang! ✨</strong></span>
+        </div>
+
+        <!-- Panduan Simbol -->
+        <div class="guide-box">
+            <span class="guide-item"><code>()</code> Kurung Biasa</span>
+            <span class="guide-item"><code>{}</code> Kurawa</span>
+            <span class="guide-item"><code>[]</code> Kurung Siku</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
